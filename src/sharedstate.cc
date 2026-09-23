@@ -47,7 +47,7 @@
 
 #include <util/rsdebug.h>
 #include <util/rserrorbubbleorexit.h>
-#include <util/rsdebuglevel1.h>
+#include <util/rsdebuglevel0.h>
 
 
 std::task<bool> SharedState::syncWithPeer(
